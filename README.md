@@ -30,11 +30,11 @@ A curated list of robotics libraries and simulators.
 
 *Communication middleware, robot software frameworks, runtime services such as launch and diagnostics, and agent orchestration for robots.*
 
-* 🟢 [ROS 2](https://github.com/ros2/ros2/wiki) ⭐ 6,353 | 🐛 142 | 📅 2026-11-17 - Version 2.0 of the Robot Operating System (ROS) software stack. [⭐ 6.2k](https://github.com/ros2/ros2) ⭐ 6,353 | 🐛 142 | 📅 2026-11-17
-* 🟢 [Dimensional](https://dimensional.org/) - Agentic operating system for physical space. [⭐ 4.6k](https://github.com/dimensionalOS/dimos) ⭐ 4,780 | 🐛 615 | 🌐 Python | 📅 2026-11-26
+* 🟢 [ROS 2](https://github.com/ros2/ros2/wiki) ⭐ 6,358 | 🐛 142 | 📅 2026-11-17 - Version 2.0 of the Robot Operating System (ROS) software stack. [⭐ 6.2k](https://github.com/ros2/ros2) ⭐ 6,358 | 🐛 142 | 📅 2026-11-17
+* 🟢 [Dimensional](https://dimensional.org/) - Agentic operating system for physical space. [⭐ 4.6k](https://github.com/dimensionalOS/dimos) ⭐ 4,781 | 🐛 615 | 🌐 Python | 📅 2026-11-27
 * 🟢 [YARP](https://www.yarp.it/) - Communication and device interfaces applicable from humanoids to embedded devices. [⭐ 603](https://github.com/robotology/yarp) ⭐ 607 | 🐛 242 | 🌐 C++ | 📅 2026-11-18
-* 🟢 [ros2\_medkit](https://selfpatch.github.io/ros2_medkit/) - Fault management and diagnostics gateway for ROS 2 with a REST API. [⭐ 276](https://github.com/selfpatch/ros2_medkit) ⭐ 291 | 🐛 114 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [Robot Control Stack (RCS)](https://robotcontrolstack.org) - ROS-free Gymnasium framework unifying MuJoCo sim and real robots for robot learning. [⭐ 164](https://github.com/RobotControlStack/robot-control-stack) ⭐ 173 | 🐛 5 | 🌐 Python | 📅 2026-11-22
+* 🟢 [ros2\_medkit](https://selfpatch.github.io/ros2_medkit/) - Fault management and diagnostics gateway for ROS 2 with a REST API. [⭐ 276](https://github.com/selfpatch/ros2_medkit) ⭐ 291 | 🐛 115 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [Robot Control Stack (RCS)](https://robotcontrolstack.org) - ROS-free Gymnasium framework unifying MuJoCo sim and real robots for robot learning. [⭐ 164](https://github.com/RobotControlStack/robot-control-stack) ⭐ 174 | 🐛 5 | 🌐 Python | 📅 2026-11-22
 * 🟡 [Micro-ROS for Arduino](https://github.com/kaiaai/micro_ros_arduino_kaiaai) ⭐ 17 | 🐛 0 | 🌐 C | 📅 2024-10-28 - a Micro-ROS fork available in the Arduino Library Manager. [⭐ 14](https://github.com/kaiaai/micro_ros_arduino_kaiaai) ⭐ 17 | 🐛 0 | 🌐 C | 📅 2024-10-28
 * [Rock](https://www.rock-robotics.org/) - Software framework for robotic systems.
 * [ROS](https://www.ros.org/) - Flexible framework for writing robot software.
@@ -58,31 +58,31 @@ A curated list of robotics libraries and simulators.
 
 *Robot description formats (URDF, SDF, MJCF, USD), their parsers and exporters, and robot model collections.*
 
-* 🟢 [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) ⭐ 4,426 | 🐛 70 | 🌐 Python | 📅 2026-11-24 - Collection of well-tuned MuJoCo models for research and development. [⭐ 4.2k](https://github.com/google-deepmind/mujoco_menagerie) ⭐ 4,426 | 🐛 70 | 🌐 Python | 📅 2026-11-24
+* 🟢 [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) ⭐ 4,434 | 🐛 71 | 🌐 Python | 📅 2026-11-24 - Collection of well-tuned MuJoCo models for research and development. [⭐ 4.2k](https://github.com/google-deepmind/mujoco_menagerie) ⭐ 4,434 | 🐛 71 | 🌐 Python | 📅 2026-11-24
 * 🟢 phobos - Add-on for Blender creating URDF and SMURF robot models. [⭐ 908](https://github.com/dfki-ric/phobos) ⭐ 916 | 🐛 15 | 🌐 Python | 📅 2026-07-14
-* 🟢 [onshape-to-robot](https://github.com/Rhoban/onshape-to-robot) ⭐ 651 | 🐛 23 | 🌐 Python | 📅 2026-11-19 - Converting OnShape assembly to robot definition (SDF or URDF) through OnShape API. [⭐ 638](https://github.com/Rhoban/onshape-to-robot) ⭐ 651 | 🐛 23 | 🌐 Python | 📅 2026-11-19
-* 🟢 [urdf](https://wiki.ros.org/urdf) - XML format for representing a robot model. [⭐ 138](https://github.com/ros/urdfdom) ⭐ 138 | 🐛 57 | 🌐 C++ | 📅 2026-11-05
+* 🟢 [onshape-to-robot](https://github.com/Rhoban/onshape-to-robot) ⭐ 651 | 🐛 22 | 🌐 Python | 📅 2026-11-27 - Converting OnShape assembly to robot definition (SDF or URDF) through OnShape API. [⭐ 638](https://github.com/Rhoban/onshape-to-robot) ⭐ 651 | 🐛 22 | 🌐 Python | 📅 2026-11-27
+* 🟢 [urdf](https://wiki.ros.org/urdf) - XML format for representing a robot model. [⭐ 138](https://github.com/ros/urdfdom) ⭐ 139 | 🐛 57 | 🌐 C++ | 📅 2026-11-05
 * [SDF](http://sdformat.org/) - XML format that describes objects and environments for robot simulators, visualization, and control. \[[bitbucket](https://bitbucket.org/osrf/sdformat)]
 
 ## [Kinematics & Dynamics](#contents)
 
 *Forward and inverse kinematics and rigid-body dynamics algorithms, without contact time-stepping.*
 
-* 🟢 [pinocchio](https://stack-of-tasks.github.io/pinocchio/) - Fast and flexible algorithms for rigid-body dynamics with analytical derivatives. [⭐ 3.8k](https://github.com/stack-of-tasks/pinocchio) ⭐ 3,888 | 🐛 104 | 🌐 C++ | 📅 2026-11-26
+* 🟢 [pinocchio](https://stack-of-tasks.github.io/pinocchio/) - Fast and flexible algorithms for rigid-body dynamics with analytical derivatives. [⭐ 3.8k](https://github.com/stack-of-tasks/pinocchio) ⭐ 3,891 | 🐛 105 | 🌐 C++ | 📅 2026-11-26
 * 🟡 [Robotics Library](https://www.roboticslibrary.org/) - Self-contained C++ library for robot kinematics, planning, and control. [⭐ 1.2k](https://github.com/roboticslibrary/rl) ⭐ 1,212 | 🐛 54 | 🌐 C++ | 📅 2025-04-15
-* 🟢 [KDL](https://www.orocos.org/kdl.html) - Orocos Kinematics and Dynamics Library for kinematic chains. [⭐ 904](https://github.com/orocos/orocos_kinematics_dynamics) ⭐ 916 | 🐛 58 | 🌐 C++ | 📅 2026-11-23
-* 🟡 [RBDL](https://rbdl.github.io/) - Rigid Body Dynamics Library based on Featherstone algorithms. [⭐ 708](https://github.com/rbdl/rbdl) ⭐ 712 | 🐛 29 | 🌐 C++ | 📅 2026-10-28
+* 🟢 [KDL](https://www.orocos.org/kdl.html) - Orocos Kinematics and Dynamics Library for kinematic chains. [⭐ 904](https://github.com/orocos/orocos_kinematics_dynamics) ⭐ 917 | 🐛 58 | 🌐 C++ | 📅 2026-11-23
+* 🟡 [RBDL](https://rbdl.github.io/) - Rigid Body Dynamics Library based on Featherstone algorithms. [⭐ 708](https://github.com/rbdl/rbdl) ⭐ 714 | 🐛 29 | 🌐 C++ | 📅 2026-10-28
 * 🟢 [PyDy](https://pydy.org/) - Multibody dynamics analysis with symbolic Python using SymPy. [⭐ 416](https://github.com/pydy/pydy) ⭐ 417 | 🐛 88 | 🌐 Python | 📅 2026-11-16
 * 🟡 RigidBodyDynamics.jl - Julia library for rigid body dynamics algorithms. [⭐ 312](https://github.com/JuliaRobotics/RigidBodyDynamics.jl) ⭐ 312 | 🐛 40 | 🌐 Julia | 📅 2024-11-08
-* 🟢 idyntree - Library for estimation and whole-body dynamics of floating-base robots. [⭐ 234](https://github.com/gbionics/idyntree) ⭐ 237 | 🐛 194 | 🌐 C++ | 📅 2026-11-23
+* 🟢 idyntree - Library for estimation and whole-body dynamics of floating-base robots. [⭐ 234](https://github.com/gbionics/idyntree) ⭐ 238 | 🐛 194 | 🌐 C++ | 📅 2026-11-23
 * 🟢 RBDyn - Rigid body dynamics algorithms using spatial algebra with Eigen. [⭐ 224](https://github.com/jrl-umi3218/RBDyn) ⭐ 231 | 🐛 14 | 🌐 C++ | 📅 2026-11-25
-* 🟢 [ARTE](https://arvc.umh.es/arte/index_en.html) - Matlab toolbox focussed on robotic manipulators. [⭐ 106](https://github.com/4rtur1t0/ARTE) ⭐ 106 | 🐛 10 | 🌐 MATLAB | 📅 2026-04-29
+* 🟢 [ARTE](https://arvc.umh.es/arte/index_en.html) - Matlab toolbox focussed on robotic manipulators. [⭐ 106](https://github.com/4rtur1t0/ARTE) ⭐ 106 | 🐛 10 | 🌐 MATLAB | 📅 2026-11-27
 * [RobWork](https://robwork.dk/) - Framework for simulation and control of robot systems. \[[gitlab](https://gitlab.com/sdurobotics/RobWork)]
 
 ### Inverse Kinematics
 
 * 🟢 IKBT - A python package to solve robot arm inverse kinematics in symbolic form. [⭐ 220](https://github.com/uw-biorobotics/IKBT) ⭐ 222 | 🐛 4 | 🌐 Python | 📅 2026-11-18
-* 🟢 ssik - Analytical inverse kinematics for 6R and 7R revolute robot arms, returning every IK branch. [⭐ 188](https://github.com/personalrobotics/ssik) ⭐ 199 | 🐛 64 | 🌐 Python | 📅 2026-11-16
+* 🟢 ssik - Analytical inverse kinematics for 6R and 7R revolute robot arms, returning every IK branch. [⭐ 188](https://github.com/personalrobotics/ssik) ⭐ 200 | 🐛 64 | 🌐 Python | 📅 2026-11-16
 * 🟢 Kinpy - A simple pure python package to solve inverse kinematics. [⭐ 181](https://github.com/neka-nat/kinpy) ⭐ 181 | 🐛 3 | 🌐 Python | 📅 2026-11-21
 
 <details>
@@ -101,36 +101,36 @@ A curated list of robotics libraries and simulators.
 
 *Embeddable engines that time-step rigid, soft, fluid, or particle dynamics with contact. See also [Comparisons](COMPARISONS.md).*
 
-* 🟢 [Genesis](https://genesis-world.readthedocs.io) - Generative and universal physics platform for robotics with GPU-accelerated parallel simulation. [⭐ 30k](https://github.com/Genesis-Embodied-AI/genesis-world) ⭐ 30,322 | 🐛 161 | 🌐 Python | 📅 2026-11-26
-* 🟢 [MuJoCo](https://mujoco.org/) - Multi-joint dynamics with contact for physics-based simulation and control. [⭐ 15.6k](https://github.com/google-deepmind/mujoco) ⭐ 18,500 | 🐛 436 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [Bullet](https://pybullet.org/) - Real-time physics simulation for games, visual effects, and robotics. [⭐ 14.8k](https://github.com/bulletphysics/bullet3) ⭐ 14,907 | 🐛 444 | 🌐 C++ | 📅 2026-10-09
-* 🟢 [Newton](https://newton-physics.github.io/newton/) - GPU-accelerated differentiable physics engine built on NVIDIA Warp for robotics simulation. [⭐ 5.8k](https://github.com/newton-physics/newton) ⭐ 6,004 | 🐛 514 | 🌐 Python | 📅 2026-11-26
+* 🟢 [Genesis](https://genesis-world.readthedocs.io) - Generative and universal physics platform for robotics with GPU-accelerated parallel simulation. [⭐ 30k](https://github.com/Genesis-Embodied-AI/genesis-world) ⭐ 30,329 | 🐛 158 | 🌐 Python | 📅 2026-11-27
+* 🟢 [MuJoCo](https://mujoco.org/) - Multi-joint dynamics with contact for physics-based simulation and control. [⭐ 15.6k](https://github.com/google-deepmind/mujoco) ⭐ 18,536 | 🐛 461 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [Bullet](https://pybullet.org/) - Real-time physics simulation for games, visual effects, and robotics. [⭐ 14.8k](https://github.com/bulletphysics/bullet3) ⭐ 14,911 | 🐛 444 | 🌐 C++ | 📅 2026-10-09
+* 🟢 [Newton](https://newton-physics.github.io/newton/) - GPU-accelerated differentiable physics engine built on NVIDIA Warp for robotics simulation. [⭐ 5.8k](https://github.com/newton-physics/newton) ⭐ 6,007 | 🐛 501 | 🌐 Python | 📅 2026-11-27
 * 🟢 [PhysX](https://nvidia-omniverse.github.io/PhysX/physx/5.5.0/index.html) - NVIDIA physics engine for real-time rigid body and vehicle simulation. [⭐ 4.8k](https://github.com/NVIDIA-Omniverse/PhysX) ⭐ 4,868 | 🐛 144 | 🌐 C++ | 📅 2026-11-18
-* 🟢 [Drake](https://drake.mit.edu/) - Planning, control, and analysis toolbox for nonlinear dynamical systems. [⭐ 4.2k](https://github.com/RobotLocomotion/drake) ⭐ 4,262 | 🐛 622 | 🌐 C++ | 📅 2026-11-26
+* 🟢 [Drake](https://drake.mit.edu/) - Planning, control, and analysis toolbox for nonlinear dynamical systems. [⭐ 4.2k](https://github.com/RobotLocomotion/drake) ⭐ 4,262 | 🐛 622 | 🌐 C++ | 📅 2026-11-27
 * 🟢 [Brax](https://github.com/google/brax) ⭐ 3,268 | 🐛 118 | 🌐 Jupyter Notebook | 📅 2026-10-20 - Massively parallel differentiable rigid body physics engine in JAX for robotics and RL. [⭐ 3.2k](https://github.com/google/brax) ⭐ 3,268 | 🐛 118 | 🌐 Jupyter Notebook | 📅 2026-10-20
-* 🟢 [CHRONO::ENGINE](https://projectchrono.org/) - Multi-physics simulation of rigid and flexible bodies, granular, and fluid systems. [⭐ 3.1k](https://github.com/projectchrono/chrono) ⭐ 3,174 | 🐛 20 | 🌐 C++ | 📅 2026-11-25
-* 🟢 [Simbody](https://simtk.org/home/simbody/) - Multibody dynamics library for biomechanical and mechanical systems. [⭐ 2.6k](https://github.com/simbody/simbody) ⭐ 2,575 | 🐛 141 | 🌐 C++ | 📅 2026-11-24
+* 🟢 [CHRONO::ENGINE](https://projectchrono.org/) - Multi-physics simulation of rigid and flexible bodies, granular, and fluid systems. [⭐ 3.1k](https://github.com/projectchrono/chrono) ⭐ 3,177 | 🐛 20 | 🌐 C++ | 📅 2026-11-25
+* 🟢 [Simbody](https://simtk.org/home/simbody/) - Multibody dynamics library for biomechanical and mechanical systems. [⭐ 2.6k](https://github.com/simbody/simbody) ⭐ 2,574 | 🐛 141 | 🌐 C++ | 📅 2026-11-24
 * 🟡 [ReactPhysics3d](https://www.reactphysics3d.com/) - Open-source 3D physics engine for rigid body simulation and collision detection. [⭐ 1.8k](https://github.com/DanielChappuis/reactphysics3d) ⭐ 1,776 | 🐛 93 | 🌐 C++ | 📅 2025-03-28
-* 🟢 [DART](http://dartsim.github.io/) - Dynamic Animation and Robotics Toolkit for multibody simulation and planning. [⭐ 1.2k](https://github.com/dartsim/dart) ⭐ 1,233 | 🐛 14 | 🌐 C++ | 📅 2026-11-25
+* 🟢 [DART](http://dartsim.github.io/) - Dynamic Animation and Robotics Toolkit for multibody simulation and planning. [⭐ 1.2k](https://github.com/dartsim/dart) ⭐ 1,233 | 🐛 14 | 🌐 C++ | 📅 2026-11-26
 * 🟢 [Newton Dynamics](http://web.archive.org/web/20080513110013/http://www.newtondynamics.com/) - Real-time physics engine for rigid body simulation. [⭐ 1k](https://github.com/MADEAPPS/newton-dynamics) ⭐ 1,025 | 🐛 0 | 🌐 HTML | 📅 2026-01-17
-* 🟢 [siconos](https://nonsmooth.gricad-pages.univ-grenoble-alpes.fr/siconos/) - Nonsmooth dynamical systems modeling and simulation platform. [⭐ 186](https://github.com/siconos/siconos) ⭐ 188 | 🐛 6 | 🌐 C | 📅 2026-11-26
-* 🟢 [MBSim](https://www.mbsim-env.de/) - Multi-body simulation environment for flexible and rigid systems. [⭐ 53](https://github.com/mbsim-env/mbsim) ⭐ 54 | 🐛 3 | 🌐 C++ | 📅 2026-11-23
+* 🟢 [siconos](https://nonsmooth.gricad-pages.univ-grenoble-alpes.fr/siconos/) - Nonsmooth dynamical systems modeling and simulation platform. [⭐ 186](https://github.com/siconos/siconos) ⭐ 188 | 🐛 6 | 🌐 C | 📅 2026-11-27
+* 🟢 [MBSim](https://www.mbsim-env.de/) - Multi-body simulation environment for flexible and rigid systems. [⭐ 53](https://github.com/mbsim-env/mbsim) ⭐ 53 | 🐛 3 | 🌐 C++ | 📅 2026-11-23
 * [IBDS](http://www.interactive-graphics.de/index.php/downloads/12-ibds) - Impulse-based dynamics simulation for rigid bodies and particle systems.
 * [MBDyn](https://www.mbdyn.org/) - General-purpose multibody dynamics analysis software. \[[code](https://www.mbdyn.org/?Software_Download)]
 * [ODE](https://ode.org/) - Open Dynamics Engine for simulating rigid body dynamics. \[[bitbucket](https://bitbucket.org/odedevs/ode)]
 
 ### Soft, Fluid & Multiphysics
 
-* 🟢 PositionBasedDynamics - Position-based methods for simulating deformable objects and fluids. [⭐ 2.3k](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics) ⭐ 2,298 | 🐛 12 | 🌐 C++ | 📅 2026-09-01
-* 🟢 [Kratos](http://www.cimne.com/kratos/) - Framework for building parallel multi-disciplinary simulation software. [⭐ 1.4k](https://github.com/KratosMultiphysics/Kratos) ⭐ 1,415 | 🐛 772 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [SOFA](https://www.sofa-framework.org/) - Simulation Open Framework Architecture for medical and physics simulation. [⭐ 1.3k](https://github.com/sofa-framework/sofa) ⭐ 1,307 | 🐛 447 | 🌐 C++ | 📅 2026-11-22
-* 🟢 [Ptera Software](https://docs.pterasoftware.com/) - Open-source package for analyzing flapping-wing flight. [⭐ 270](https://github.com/camUrban/PteraSoftware) ⭐ 277 | 🐛 34 | 🌐 Python | 📅 2026-11-24
+* 🟢 PositionBasedDynamics - Position-based methods for simulating deformable objects and fluids. [⭐ 2.3k](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics) ⭐ 2,299 | 🐛 12 | 🌐 C++ | 📅 2026-09-01
+* 🟢 [Kratos](http://www.cimne.com/kratos/) - Framework for building parallel multi-disciplinary simulation software. [⭐ 1.4k](https://github.com/KratosMultiphysics/Kratos) ⭐ 1,416 | 🐛 770 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [SOFA](https://www.sofa-framework.org/) - Simulation Open Framework Architecture for medical and physics simulation. [⭐ 1.3k](https://github.com/sofa-framework/sofa) ⭐ 1,308 | 🐛 448 | 🌐 C++ | 📅 2026-11-22
+* 🟢 [Ptera Software](https://docs.pterasoftware.com/) - Open-source package for analyzing flapping-wing flight. [⭐ 270](https://github.com/camUrban/PteraSoftware) ⭐ 277 | 🐛 35 | 🌐 Python | 📅 2026-11-27
 * [ARCSim](http://graphics.berkeley.edu/resources/ARCSim/index.html) - Adaptive remeshing cloth and shell simulator for thin deformable objects.
 
 <details>
 <summary>Inactive (8): archived or no commits for 3+ years</summary>
 
-* [Fluid Engine Dev - Jet](https://fluidenginedevelopment.org/) - Fluid simulation engine for computer graphics applications. [⭐ 2.1k](https://github.com/doyubkim/fluid-engine-dev) ⭐ 2,110 | 🐛 60 | 🌐 C++ | 📅 2023-12-24 · last commit 2022
+* [Fluid Engine Dev - Jet](https://fluidenginedevelopment.org/) - Fluid simulation engine for computer graphics applications. [⭐ 2.1k](https://github.com/doyubkim/fluid-engine-dev) ⭐ 2,111 | 🐛 60 | 🌐 C++ | 📅 2023-12-24 · last commit 2022
 * [nphysics](https://nphysics.org/) - 2D and 3D rigid body physics engine written in Rust. [⭐ 1.6k](https://github.com/dimforge/nphysics) ⭐ 1,650 | 🐛 44 | 🌐 Rust | 📅 2021-07-27 · last commit 2021
 * Tiny Differentiable Simulator - Header-only differentiable physics engine for robotics. [⭐ 1.4k](https://github.com/erwincoumans/tiny-differentiable-simulator) ⭐ 1,384 | 🐛 12 | 🌐 C++ | 📅 2026-11-25 · last commit 2023
 * 💀 qu3e - Lightweight 3D physics engine for rigid body dynamics. [⭐ 993](https://github.com/RandyGaul/qu3e) ⚠️ Archived · last commit 2021
@@ -146,20 +146,20 @@ A curated list of robotics libraries and simulators.
 *Simulation applications with worlds, sensors, rendering, and robot middleware bridges.*
 
 * 🟢 AirSim - Simulator based on Unreal Engine for autonomous vehicles. [⭐ 18.5k](https://github.com/Microsoft/AirSim) ⭐ 18,639 | 🐛 781 | 🌐 C++ | 📅 2026-09-15
-* 🟢 [PyBullet](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/edit#heading=h.2ye70wns7io3) - An easy to use simulator for robotics and deep reinforcement learning. [⭐ 14.8k](https://github.com/bulletphysics/bullet3) ⭐ 14,907 | 🐛 444 | 🌐 C++ | 📅 2026-10-09
-* 🟢 [CARLA](https://carla.org/) - Open-source simulator for autonomous driving research. [⭐ 14.5k](https://github.com/carla-simulator/carla) ⭐ 14,713 | 🐛 990 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [Webots](http://www.cyberbotics.com/) - Development environment to model, program, and simulate robots and mechanical systems. [⭐ 4.7k](https://github.com/cyberbotics/webots) ⭐ 4,779 | 🐛 225 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [Isaac Sim](https://developer.nvidia.com/isaac/sim) - NVIDIA's GPU-accelerated robotics simulation platform with PhysX 5 and RTX rendering. [⭐ 4.2k](https://github.com/isaac-sim/IsaacSim) ⭐ 4,544 | 🐛 109 | 🌐 Python | 📅 2026-11-16
+* 🟢 [PyBullet](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/edit#heading=h.2ye70wns7io3) - An easy to use simulator for robotics and deep reinforcement learning. [⭐ 14.8k](https://github.com/bulletphysics/bullet3) ⭐ 14,911 | 🐛 444 | 🌐 C++ | 📅 2026-10-09
+* 🟢 [CARLA](https://carla.org/) - Open-source simulator for autonomous driving research. [⭐ 14.5k](https://github.com/carla-simulator/carla) ⭐ 14,720 | 🐛 988 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [Webots](http://www.cyberbotics.com/) - Development environment to model, program, and simulate robots and mechanical systems. [⭐ 4.7k](https://github.com/cyberbotics/webots) ⭐ 4,782 | 🐛 223 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [Isaac Sim](https://developer.nvidia.com/isaac/sim) - NVIDIA's GPU-accelerated robotics simulation platform with PhysX 5 and RTX rendering. [⭐ 4.2k](https://github.com/isaac-sim/IsaacSim) ⭐ 4,549 | 🐛 109 | 🌐 Python | 📅 2026-11-16
 * 🟢 [Habitat-Sim](https://aihabitat.org/) - Simulation platform for research in embodied artificial intelligence. [⭐ 3.8k](https://github.com/facebookresearch/habitat-sim) ⚠️ Archived
-* 🟢 [Unity](https://unity.com/solutions/automotive-transportation-manufacturing/robotics) - Game engine with open-source robotics simulation tools and tutorials. [⭐ 2.6k](https://github.com/Unity-Technologies/Unity-Robotics-Hub) ⭐ 2,617 | 🐛 56 | 🌐 C# | 📅 2026-09-22
+* 🟢 [Unity](https://unity.com/solutions/automotive-transportation-manufacturing/robotics) - Game engine with open-source robotics simulation tools and tutorials. [⭐ 2.6k](https://github.com/Unity-Technologies/Unity-Robotics-Hub) ⭐ 2,618 | 🐛 56 | 🌐 C# | 📅 2026-09-22
 * 🟡 [AI2-THOR](https://ai2thor.allenai.org/) - Interactive household environment for embodied AI with Unity backend. [⭐ 1.8k](https://github.com/allenai/ai2thor) ⭐ 1,832 | 🐛 281 | 🌐 C# | 📅 2025-11-04
-* 🟢 [Gazebo Sim](https://gazebosim.org/) - Open source robotics simulator (formerly Ignition Gazebo). [⭐ 1.5k](https://github.com/gazebosim/gz-sim) ⭐ 1,596 | 🐛 696 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [Rigs of Rods](https://www.rigsofrods.org/) - Soft-body vehicle simulator using beam physics. [⭐ 1.3k](https://github.com/RigsOfRods/rigs-of-rods) ⭐ 1,305 | 🐛 244 | 🌐 C++ | 📅 2026-11-21
-* 🟢 [SAPIEN](https://sapien.ucsd.edu) - Physics-rich simulation environment for articulated objects and manipulation. [⭐ 853](https://github.com/haosulab/SAPIEN) ⭐ 875 | 🐛 89 | 🌐 C++ | 📅 2026-11-23
+* 🟢 [Gazebo Sim](https://gazebosim.org/) - Open source robotics simulator (formerly Ignition Gazebo). [⭐ 1.5k](https://github.com/gazebosim/gz-sim) ⭐ 1,597 | 🐛 697 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [Rigs of Rods](https://www.rigsofrods.org/) - Soft-body vehicle simulator using beam physics. [⭐ 1.3k](https://github.com/RigsOfRods/rigs-of-rods) ⭐ 1,306 | 🐛 244 | 🌐 C++ | 📅 2026-11-21
+* 🟢 [SAPIEN](https://sapien.ucsd.edu) - Physics-rich simulation environment for articulated objects and manipulation. [⭐ 853](https://github.com/haosulab/SAPIEN) ⭐ 876 | 🐛 89 | 🌐 C++ | 📅 2026-11-23
 * 🟢 [Hexapod Robot Simulator](https://hexapod.netlify.app/) - Open-source hexapod robot inverse kinematics and gaits visualizer. [⭐ 796](https://github.com/mithi/hexapod) ⭐ 802 | 🐛 18 | 🌐 JavaScript | 📅 2026-01-22
-* 🟢 [mvsim](https://wiki.ros.org/mvsim) - Lightweight multi-vehicle 2D simulator with ROS integration. [⭐ 417](https://github.com/MRPT/mvsim) ⭐ 422 | 🐛 4 | 🌐 C++ | 📅 2026-11-26
+* 🟢 [mvsim](https://wiki.ros.org/mvsim) - Lightweight multi-vehicle 2D simulator with ROS integration. [⭐ 417](https://github.com/MRPT/mvsim) ⭐ 422 | 🐛 3 | 🌐 C++ | 📅 2026-11-26
 * 🟢 [ARGoS](https://www.argos-sim.info/) - Physics-based simulator designed to simulate large-scale robot swarms. [⭐ 321](https://github.com/ilpincy/argos3) ⭐ 323 | 🐛 33 | 🌐 C++ | 📅 2026-10-05
-* 🟢 [CoppeliaSim](https://www.coppeliarobotics.com/) - Formaly V-REP. Virtual robot experimentation platform. [⭐ 152](https://github.com/CoppeliaRobotics/CoppeliaSimLib) ⭐ 154 | 🐛 1 | 🌐 C++ | 📅 2026-11-25
+* 🟢 [CoppeliaSim](https://www.coppeliarobotics.com/) - Formaly V-REP. Virtual robot experimentation platform. [⭐ 152](https://github.com/CoppeliaRobotics/CoppeliaSimLib) ⭐ 154 | 🐛 1 | 🌐 C++ | 📅 2026-11-27
 * 🟡 [MARS](http://rock-simulation.github.io/mars/) - Machina Arte Robotum Simulans — a cross-platform simulation environment. [⭐ 69](https://github.com/rock-simulation/mars) ⭐ 69 | 🐛 30 | 🌐 C++ | 📅 2025-09-01
 * 🟡 [PyBullet\_Industrial](https://pybullet-industrial.readthedocs.io/en/latest/) - PyBullet extension for simulating robotic manufacturing processes like milling and 3D printing. [⭐ 56](https://github.com/WBK-Robotics/pybullet_industrial) ⭐ 58 | 🐛 17 | 🌐 Python | 📅 2025-06-17
 * 🟡 [AVIS Engine](https://avisengine.com) - Fast simulation software for autonomous vehicle development. [⭐ 22](https://github.com/AvisEngine/AVIS-Engine-Python-API) ⭐ 22 | 🐛 10 | 🌐 Python | 📅 2026-11-26
@@ -189,15 +189,15 @@ A curated list of robotics libraries and simulators.
 
 *Path planning, trajectory generation and time-parameterization, task and behavior planning, and navigation stacks.*
 
-* 🟢 [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) ⭐ 3,630 | 🐛 8 | 🌐 C++ | 📅 2026-04-24 - ROS planner and controller plugins for mobile robot navigation. [⭐ 3.6k](https://github.com/ai-winter/ros_motion_planning) ⭐ 3,630 | 🐛 8 | 🌐 C++ | 📅 2026-04-24
-* 🟢 [OMPL](https://ompl.kavrakilab.org/) - Open motion planning library. [⭐ 2.2k](https://github.com/ompl/ompl) ⭐ 2,211 | 🐛 105 | 🌐 C++ | 📅 2026-11-06
-* 🟢 [MoveIt!](https://moveit.ai/) - Motion planning framework. [⭐ 2.1k](https://github.com/moveit/moveit) ⭐ 2,097 | 🐛 621 | 🌐 C++ | 📅 2026-07-20
-* 🟢 [cuRobo](https://curobo.org) - A CUDA accelerated library containing a suite of robotics algorithms that run significantly faster. [⭐ 1.9k](https://github.com/nvlabs/curobo) ⭐ 2,046 | 🐛 14 | 🌐 Python | 📅 2026-11-21
-* 🟢 [Ruckig](https://github.com/pantor/ruckig) ⭐ 1,459 | 🐛 29 | 🌐 C++ | 📅 2026-11-24 - Real-time, time-optimal and jerk-constrained online trajectory generation. [⭐ 1.4k](https://github.com/pantor/ruckig) ⭐ 1,459 | 🐛 29 | 🌐 C++ | 📅 2026-11-24
+* 🟢 [ROS Motion Planning](https://github.com/ai-winter/ros_motion_planning) ⭐ 3,629 | 🐛 8 | 🌐 C++ | 📅 2026-04-24 - ROS planner and controller plugins for mobile robot navigation. [⭐ 3.6k](https://github.com/ai-winter/ros_motion_planning) ⭐ 3,629 | 🐛 8 | 🌐 C++ | 📅 2026-04-24
+* 🟢 [OMPL](https://ompl.kavrakilab.org/) - Open motion planning library. [⭐ 2.2k](https://github.com/ompl/ompl) ⭐ 2,212 | 🐛 105 | 🌐 C++ | 📅 2026-11-06
+* 🟢 [MoveIt!](https://moveit.ai/) - Motion planning framework. [⭐ 2.1k](https://github.com/moveit/moveit) ⭐ 2,098 | 🐛 621 | 🌐 C++ | 📅 2026-07-20
+* 🟢 [cuRobo](https://curobo.org) - A CUDA accelerated library containing a suite of robotics algorithms that run significantly faster. [⭐ 1.9k](https://github.com/nvlabs/curobo) ⭐ 2,051 | 🐛 14 | 🌐 Python | 📅 2026-11-21
+* 🟢 [Ruckig](https://github.com/pantor/ruckig) ⭐ 1,462 | 🐛 29 | 🌐 C++ | 📅 2026-11-24 - Real-time, time-optimal and jerk-constrained online trajectory generation. [⭐ 1.4k](https://github.com/pantor/ruckig) ⭐ 1,462 | 🐛 29 | 🌐 C++ | 📅 2026-11-24
 * 🟢 [Python Motion Planning](https://github.com/ai-winter/python_motion_planning) ⭐ 1,108 | 🐛 2 | 🌐 Python | 📅 2026-09-15 - Python implementations of path planners, trajectory trackers, and curve generators. [⭐ 1.1k](https://github.com/ai-winter/python_motion_planning) ⭐ 1,108 | 🐛 2 | 🌐 Python | 📅 2026-09-15
-* 🟢 [TOPP-RA](https://hungpham2511.github.io/toppra/) - Time-parameterizing robot trajectories subject to kinematic and dynamic constraints. [⭐ 934](https://github.com/hungpham2511/toppra) ⭐ 950 | 🐛 36 | 🌐 Python | 📅 2026-11-05
-* 🟢 Fields2Cover - Robust and efficient coverage paths for autonomous agricultural vehicles. [⭐ 909](https://github.com/fields2cover/fields2cover) ⭐ 937 | 🐛 32 | 🌐 C++ | 📅 2026-11-25
-* 🟢 [OpenRAVE](https://www.openrave.org/) - Open Robotics Automation Virtual Environment for planning and simulation. [⭐ 821](https://github.com/rdiankov/openrave) ⭐ 825 | 🐛 355 | 🌐 C++ | 📅 2026-11-26
+* 🟢 [TOPP-RA](https://hungpham2511.github.io/toppra/) - Time-parameterizing robot trajectories subject to kinematic and dynamic constraints. [⭐ 934](https://github.com/hungpham2511/toppra) ⭐ 951 | 🐛 36 | 🌐 Python | 📅 2026-11-05
+* 🟢 Fields2Cover - Robust and efficient coverage paths for autonomous agricultural vehicles. [⭐ 909](https://github.com/fields2cover/fields2cover) ⭐ 939 | 🐛 32 | 🌐 C++ | 📅 2026-11-25
+* 🟢 [OpenRAVE](https://www.openrave.org/) - Open Robotics Automation Virtual Environment for planning and simulation. [⭐ 821](https://github.com/rdiankov/openrave) ⭐ 825 | 🐛 354 | 🌐 C++ | 📅 2026-11-27
 * 🟢 [Klampt](https://klampt.org/) - Robot planning, control, and simulation with visualization support. [⭐ 437](https://github.com/krishauser/Klampt) ⭐ 439 | 🐛 27 | 🌐 C++ | 📅 2026-01-10
 * 🟢 [The Kautham Project](https://sir.upc.es/projects/kautham/) - A robot simulation toolkit for motion planning. [⭐ 24](https://github.com/iocroblab/kautham) ⭐ 25 | 🐛 0 | 🌐 C++ | 📅 2026-07-24
 * [CuiKSuite](http://www.iri.upc.edu/people/porta/Soft/CuikSuite2-Doc/html/) - Applications to solve position analysis and path planning problems.
@@ -220,16 +220,16 @@ A curated list of robotics libraries and simulators.
 
 *Model-based control: MPC, trajectory optimization, whole-body and task-space control.*
 
-* 🟢 OCS2 - Efficient continuous and discrete time optimal control implementation. [⭐ 1.5k](https://github.com/leggedrobotics/ocs2) ⭐ 1,545 | 🐛 55 | 🌐 C++ | 📅 2026-09-29
-* 🟢 Crocoddyl - Optimal control library for robot control under contact sequence. [⭐ 1.3k](https://github.com/loco-3d/crocoddyl) ⭐ 1,335 | 🐛 21 | 🌐 C++ | 📅 2026-11-24
+* 🟢 OCS2 - Efficient continuous and discrete time optimal control implementation. [⭐ 1.5k](https://github.com/leggedrobotics/ocs2) ⭐ 1,546 | 🐛 55 | 🌐 C++ | 📅 2026-09-29
+* 🟢 Crocoddyl - Optimal control library for robot control under contact sequence. [⭐ 1.3k](https://github.com/loco-3d/crocoddyl) ⭐ 1,336 | 🐛 21 | 🌐 C++ | 📅 2026-11-24
 * 🟡 TrajectoryOptimization - A fast trajectory optimization library written in Julia. [⭐ 400](https://github.com/RoboticExplorationLab/TrajectoryOptimization.jl) ⭐ 403 | 🐛 23 | 🌐 Julia | 📅 2026-10-15
-* 🟢 Bioptim - Python framework for musculoskeletal optimal control in biomechanics. [⭐ 120](https://github.com/pyomeca/bioptim) ⭐ 121 | 🐛 98 | 🌐 Python | 📅 2026-11-26
+* 🟢 Bioptim - Python framework for musculoskeletal optimal control in biomechanics. [⭐ 120](https://github.com/pyomeca/bioptim) ⭐ 121 | 🐛 98 | 🌐 Python | 📅 2026-11-27
 * 🟡 [Ungar](https://github.com/fdevinc/ungar) ⭐ 109 | 🐛 5 | 🌐 C++ | 📅 2024-07-16 - Expressive and efficient implementation of optimal control problems using template metaprogramming. [⭐ 108](https://github.com/fdevinc/ungar) ⭐ 109 | 🐛 5 | 🌐 C++ | 📅 2024-07-16
 
 <details>
 <summary>Inactive (3): archived or no commits for 3+ years</summary>
 
-* [Control Toolbox](https://ethz-adrl.github.io/ct/) - Open-Source C++ Library for Robotics, Optimal and Model Predictive Control. [⭐ 1.7k](https://github.com/ethz-adrl/control-toolbox) ⭐ 1,728 | 🐛 64 | 🌐 C++ | 📅 2022-11-09 · last commit 2021
+* [Control Toolbox](https://ethz-adrl.github.io/ct/) - Open-Source C++ Library for Robotics, Optimal and Model Predictive Control. [⭐ 1.7k](https://github.com/ethz-adrl/control-toolbox) ⭐ 1,729 | 🐛 64 | 🌐 C++ | 📅 2022-11-09 · last commit 2021
 * [towr](https://wiki.ros.org/towr) - A light-weight, Eigen-based C++ library for trajectory optimization for legged robots. [⭐ 1.1k](https://github.com/ethz-adrl/towr) ⭐ 1,089 | 🐛 27 | 🌐 C++ | 📅 2023-04-17 · last commit 2021
 * [FROST](https://ayonga.github.io/frost-dev/index.html) - Fast Robot Optimization and Simulation Toolkit for hybrid dynamical systems in MATLAB. [⭐ 170](https://github.com/ayonga/frost-dev) ⭐ 170 | 🐛 11 | 🌐 MATLAB | 📅 2023-11-29 · last commit 2021
 
@@ -239,16 +239,16 @@ A curated list of robotics libraries and simulators.
 
 *General-purpose numerical solvers (LP, QP, NLP, least squares, black-box) and modeling layers.*
 
-* 🟢 [Ceres Solver](http://ceres-solver.org/) - Large scale nonlinear optimization library. [⭐ 4.6k](https://github.com/ceres-solver/ceres-solver) ⭐ 4,615 | 🐛 45 | 🌐 C++ | 📅 2026-11-20
+* 🟢 [Ceres Solver](http://ceres-solver.org/) - Large scale nonlinear optimization library. [⭐ 4.6k](https://github.com/ceres-solver/ceres-solver) ⭐ 4,616 | 🐛 45 | 🌐 C++ | 📅 2026-11-20
 * 🟢 [pymoo](https://www.pymoo.org/) - Multi-objective Optimization in Python. [⭐ 3k](https://github.com/anyoptimization/pymoo) ⭐ 3,008 | 🐛 7 | 🌐 Python | 📅 2026-11-12
-* 🟢 [CasADi](https://github.com/casadi/casadi/wiki) ⭐ 2,338 | 🐛 716 | 🌐 C++ | 📅 2026-11-26 - Symbolic framework for algorithmic differentiation and numeric optimization. [⭐ 2.3k](https://github.com/casadi/casadi) ⭐ 2,338 | 🐛 716 | 🌐 C++ | 📅 2026-11-26
-* 🟢 [NLopt](https://nlopt.readthedocs.io/en/latest/) - Nonlinear optimization. [⭐ 2.3k](https://github.com/stevengj/nlopt) ⭐ 2,290 | 🐛 97 | 🌐 C | 📅 2026-11-26
-* 🟢 [OSQP](https://osqp.org/) - The Operator Splitting QP Solver. [⭐ 2.2k](https://github.com/osqp/osqp) ⭐ 2,234 | 🐛 144 | 🌐 C | 📅 2026-01-12
-* 🟢 [Ipopt](https://projects.coin-or.org/Ipopt) - Large scale nonlinear optimization library. [⭐ 1.8k](https://github.com/coin-or/Ipopt) ⭐ 1,805 | 🐛 16 | 🌐 C++ | 📅 2026-10-10
+* 🟢 [CasADi](https://github.com/casadi/casadi/wiki) ⭐ 2,338 | 🐛 719 | 🌐 C++ | 📅 2026-11-27 - Symbolic framework for algorithmic differentiation and numeric optimization. [⭐ 2.3k](https://github.com/casadi/casadi) ⭐ 2,338 | 🐛 719 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [NLopt](https://nlopt.readthedocs.io/en/latest/) - Nonlinear optimization. [⭐ 2.3k](https://github.com/stevengj/nlopt) ⭐ 2,290 | 🐛 98 | 🌐 C | 📅 2026-11-26
+* 🟢 [OSQP](https://osqp.org/) - The Operator Splitting QP Solver. [⭐ 2.2k](https://github.com/osqp/osqp) ⭐ 2,237 | 🐛 144 | 🌐 C | 📅 2026-01-12
+* 🟢 [Ipopt](https://projects.coin-or.org/Ipopt) - Large scale nonlinear optimization library. [⭐ 1.8k](https://github.com/coin-or/Ipopt) ⭐ 1,805 | 🐛 17 | 🌐 C++ | 📅 2026-10-10
 * 🟢 [Pagmo](https://esa.github.io/pagmo2/index.html) - Scientific library for massively parallel optimization. [⭐ 937](https://github.com/esa/pagmo2) ⭐ 942 | 🐛 38 | 🌐 C++ | 📅 2026-11-12
 * 🟡 [OptimLib](https://github.com/kthohr/optim) ⭐ 899 | 🐛 13 | 🌐 C++ | 📅 2024-04-28 - Lightweight C++ library of numerical optimization methods for nonlinear functions. [⭐ 898](https://github.com/kthohr/optim) ⭐ 899 | 🐛 13 | 🌐 C++ | 📅 2024-04-28
 * 🟢 ifopt - An Eigen-based, light-weight C++ Interface to Nonlinear Programming Solvers (Ipopt, Snopt). [⭐ 866](https://github.com/ethz-adrl/ifopt) ⭐ 870 | 🐛 19 | 🌐 C++ | 📅 2025-11-03
-* 🟢 qpsolvers - Quadratic Programming solvers in Python with a unified API. [⭐ 760](https://github.com/qpsolvers/qpsolvers) ⭐ 764 | 🐛 7 | 🌐 Python | 📅 2026-11-17
+* 🟢 qpsolvers - Quadratic Programming solvers in Python with a unified API. [⭐ 760](https://github.com/qpsolvers/qpsolvers) ⭐ 764 | 🐛 6 | 🌐 Python | 📅 2026-11-27
 * 🟢 hpipm - High-performance interior-point-method QP solvers (Ipopt, Snopt). [⭐ 710](https://github.com/giaf/hpipm) ⭐ 718 | 🐛 49 | 🌐 C | 📅 2026-11-26
 * 🟢 [Optimization Engine (OpEn)](https://alphaville.github.io/optimization-engine/) - Embedded nonconvex optimization with code generation for real-time control, with ROS support. [⭐ 651](https://github.com/alphaville/optimization-engine) ⭐ 656 | 🐛 12 | 🌐 Rust | 📅 2026-03-31
 * 🟢 [SCS](https://web.stanford.edu/~boyd/papers/scs.html) - Numerical optimization for solving large-scale convex cone problems. [⭐ 638](https://github.com/cvxgrp/scs) ⭐ 639 | 🐛 8 | 🌐 C | 📅 2026-11-26
@@ -295,9 +295,9 @@ A curated list of robotics libraries and simulators.
 
 *SLAM, odometry, factor graphs, filtering and sensor fusion, calibration, and mapping.*
 
-* 🟡 Cartographer - Real-time SLAM in 2D and 3D across multiple platforms and sensor configurations. [⭐ 8k](https://github.com/cartographer-project/cartographer) ⭐ 8,021 | 🐛 241 | 🌐 C++ | 📅 2024-01-05
-* 🟢 [RTAB-Map](http://introlab.github.io/rtabmap/) - RGB-D Graph SLAM approach based on a global Bayesian loop closure detector. [⭐ 4k](https://github.com/introlab/rtabmap) ⭐ 4,128 | 🐛 585 | 🌐 C++ | 📅 2026-11-24
-* 🟢 GTSAM - Smoothing and mapping (SAM) in robotics and vision. [⭐ 3.7k](https://github.com/borglab/gtsam) ⭐ 3,808 | 🐛 18 | 🌐 Jupyter Notebook | 📅 2026-11-26
+* 🟡 Cartographer - Real-time SLAM in 2D and 3D across multiple platforms and sensor configurations. [⭐ 8k](https://github.com/cartographer-project/cartographer) ⭐ 8,023 | 🐛 241 | 🌐 C++ | 📅 2024-01-05
+* 🟢 [RTAB-Map](http://introlab.github.io/rtabmap/) - RGB-D Graph SLAM approach based on a global Bayesian loop closure detector. [⭐ 4k](https://github.com/introlab/rtabmap) ⭐ 4,129 | 🐛 585 | 🌐 C++ | 📅 2026-11-24
+* 🟢 GTSAM - Smoothing and mapping (SAM) in robotics and vision. [⭐ 3.7k](https://github.com/borglab/gtsam) ⭐ 3,808 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2026-11-26
 * 🟢 [mrpt](https://www.mrpt.org/) - Mobile Robot Programming Toolkit for SLAM, navigation, and computer vision. [⭐ 2.2k](https://github.com/MRPT/mrpt) ⭐ 2,177 | 🐛 19 | 🌐 C++ | 📅 2026-11-25
 * 🟡 ElasticFusion - Real-time dense visual SLAM system. [⭐ 1.9k](https://github.com/mp3guy/ElasticFusion) ⭐ 1,933 | 🐛 5 | 🌐 C++ | 📅 2025-08-03
 * 🟢 fuse - General architecture for performing sensor fusion live on a robot. [⭐ 882](https://github.com/locusrobotics/fuse) ⭐ 884 | 🐛 49 | 🌐 C++ | 📅 2026-11-16
@@ -314,7 +314,7 @@ A curated list of robotics libraries and simulators.
 <details>
 <summary>Inactive (7): archived or no commits for 3+ years</summary>
 
-* ORB-SLAM2 - Real-time SLAM library for Monocular, Stereo and RGB-D cameras. [⭐ 10.2k](https://github.com/raulmur/ORB_SLAM2) ⭐ 10,279 | 🐛 806 | 🌐 C++ | 📅 2024-05-15 · last commit 2017
+* ORB-SLAM2 - Real-time SLAM library for Monocular, Stereo and RGB-D cameras. [⭐ 10.2k](https://github.com/raulmur/ORB_SLAM2) ⭐ 10,281 | 🐛 806 | 🌐 C++ | 📅 2024-05-15 · last commit 2017
 * [LSD-SLAM](https://vision.in.tum.de/research/vslam/lsdslam) - Real-time monocular SLAM. [⭐ 2.7k](https://github.com/tum-vision/lsd_slam) ⭐ 2,735 | 🐛 240 | 🌐 C++ | 📅 2023-03-23 · last commit 2014
 * [DSO](https://vision.in.tum.de/research/vslam/dso) - Novel direct and sparse formulation for Visual Odometry. [⭐ 2.5k](https://github.com/JakobEngel/dso) ⭐ 2,460 | 🐛 138 | 🌐 C++ | 📅 2024-02-23 · last commit 2021
 * voxblox - Flexible voxel-based mapping focusing on truncated and Euclidean signed distance fields. [⭐ 1.7k](https://github.com/ethz-asl/voxblox) ⭐ 1,690 | 🐛 77 | 🌐 C++ | 📅 2024-07-01 · last commit 2021
@@ -328,8 +328,8 @@ A curated list of robotics libraries and simulators.
 
 *Image and point-cloud processing, detection, pose estimation and tracking, and visual servoing.*
 
-* 🟢 [PCL](https://pointclouds.org/) - 2D/3D image and point cloud processing. [⭐ 11.2k](https://github.com/PointCloudLibrary/pcl) ⭐ 11,234 | 🐛 596 | 🌐 C++ | 📅 2026-11-14
-* 🟢 [ViSP](http://visp.inria.fr/) - Visual Servoing Platform. [⭐ 928](https://github.com/lagadic/visp) ⭐ 950 | 🐛 2 | 🌐 C++ | 📅 2026-11-25
+* 🟢 [PCL](https://pointclouds.org/) - 2D/3D image and point cloud processing. [⭐ 11.2k](https://github.com/PointCloudLibrary/pcl) ⭐ 11,236 | 🐛 596 | 🌐 C++ | 📅 2026-11-14
+* 🟢 [ViSP](http://visp.inria.fr/) - Visual Servoing Platform. [⭐ 928](https://github.com/lagadic/visp) ⭐ 950 | 🐛 2 | 🌐 C++ | 📅 2026-11-27
 * 🟢 [BundleTrack](https://github.com/wenbowen123/BundleTrack) ⭐ 688 | 🐛 12 | 🌐 C++ | 📅 2026-04-13 - 6D Pose Tracking for Novel Objects without 3D Models. [⭐ 687](https://github.com/wenbowen123/BundleTrack) ⭐ 688 | 🐛 12 | 🌐 C++ | 📅 2026-04-13
 
 <details>
@@ -343,8 +343,8 @@ A curated list of robotics libraries and simulators.
 
 *Grasp synthesis, detection, and planning, and dexterous manipulation.*
 
-* 🟢 [AnyGrasp SDK](https://github.com/graspnet/anygrasp_sdk) ⭐ 1,068 | 🐛 71 | 🌐 Python | 📅 2026-07-13 - SDK for AnyGrasp, a 6-DoF grasp pose detection method. [⭐ 1k](https://github.com/graspnet/anygrasp_sdk) ⭐ 1,068 | 🐛 71 | 🌐 Python | 📅 2026-07-13
-* 🟡 [Contact-GraspNet](https://github.com/NVlabs/contact_graspnet) ⭐ 553 | 🐛 25 | 🌐 Python | 📅 2024-11-21 - 6-DoF grasp generation for parallel-jaw grippers using contact maps. [⭐ 538](https://github.com/NVlabs/contact_graspnet) ⭐ 553 | 🐛 25 | 🌐 Python | 📅 2024-11-21
+* 🟢 [AnyGrasp SDK](https://github.com/graspnet/anygrasp_sdk) ⭐ 1,069 | 🐛 71 | 🌐 Python | 📅 2026-07-13 - SDK for AnyGrasp, a 6-DoF grasp pose detection method. [⭐ 1k](https://github.com/graspnet/anygrasp_sdk) ⭐ 1,069 | 🐛 71 | 🌐 Python | 📅 2026-07-13
+* 🟡 [Contact-GraspNet](https://github.com/NVlabs/contact_graspnet) ⭐ 554 | 🐛 25 | 🌐 Python | 📅 2024-11-21 - 6-DoF grasp generation for parallel-jaw grippers using contact maps. [⭐ 538](https://github.com/NVlabs/contact_graspnet) ⭐ 554 | 🐛 25 | 🌐 Python | 📅 2024-11-21
 * 🟢 [GraspNet API](https://github.com/graspnet/graspnetAPI) ⭐ 371 | 🐛 15 | 🌐 Python | 📅 2026-06-29 - Python API and evaluation tools for the GraspNet benchmark. [⭐ 369](https://github.com/graspnet/graspnetAPI) ⭐ 371 | 🐛 15 | 🌐 Python | 📅 2026-06-29
 
 <details>
@@ -358,22 +358,22 @@ A curated list of robotics libraries and simulators.
 
 *Robot foundation models (VLA), imitation and reinforcement learning libraries, learning environments, and benchmarks.*
 
-* 🟢 LeRobot - Pretrained models, datasets, and simulation environments for real-world robotics in PyTorch. [⭐ 28.1k](https://github.com/huggingface/lerobot) ⭐ 29,106 | 🐛 1,044 | 🌐 Python | 📅 2026-11-26
-* 🟢 [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) ⭐ 14,052 | 🐛 93 | 🌐 Python | 📅 2026-10-26 - Reliable implementations of reinforcement learning algorithms in PyTorch. [⭐ 13.9k](https://github.com/DLR-RM/stable-baselines3) ⭐ 14,052 | 🐛 93 | 🌐 Python | 📅 2026-10-26
-* 🟢 [Gymnasium](https://gymnasium.farama.org/) - Developing and comparing reinforcement learning algorithms. [⭐ 12.7k](https://github.com/Farama-Foundation/Gymnasium) ⭐ 12,859 | 🐛 130 | 🌐 Python | 📅 2026-11-25
-* 🟢 [CleanRL](https://github.com/vwxyzjn/cleanrl) ⭐ 10,731 | 🐛 109 | 🌐 Python | 📅 2026-04-20 - Single-file implementations of deep reinforcement learning algorithms. [⭐ 10.5k](https://github.com/vwxyzjn/cleanrl) ⭐ 10,731 | 🐛 109 | 🌐 Python | 📅 2026-04-20
-* 🟢 [Isaac Lab](https://isaac-sim.github.io/IsaacLab/) - GPU-accelerated open-source framework for robot learning built on NVIDIA Isaac Sim. [⭐ 8.3k](https://github.com/isaac-sim/IsaacLab) ⭐ 8,731 | 🐛 405 | 🌐 Python | 📅 2026-11-26
-* 🟢 [ManiSkill](https://github.com/mani-skill/ManiSkill) ⭐ 3,551 | 🐛 172 | 🌐 Python | 📅 2026-08-04 - Robot simulation and manipulation learning package powered by SAPIEN. [⭐ 3.4k](https://github.com/mani-skill/ManiSkill) ⭐ 3,551 | 🐛 172 | 🌐 Python | 📅 2026-08-04
-* 🟡 [Legged Gym](https://github.com/leggedrobotics/legged_gym) ⭐ 3,200 | 🐛 59 | 🌐 Python | 📅 2025-05-29 - Isaac Gym environments for legged robot locomotion training. [⭐ 3.1k](https://github.com/leggedrobotics/legged_gym) ⭐ 3,200 | 🐛 59 | 🌐 Python | 📅 2025-05-29
-* 🟢 [robosuite](https://robosuite.ai/docs/) - A modular simulation framework and benchmark for robot learning. [⭐ 2.7k](https://github.com/ARISE-Initiative/robosuite) ⭐ 2,723 | 🐛 138 | 🌐 Python | 📅 2026-11-19
+* 🟢 LeRobot - Pretrained models, datasets, and simulation environments for real-world robotics in PyTorch. [⭐ 28.1k](https://github.com/huggingface/lerobot) ⭐ 29,123 | 🐛 1,049 | 🌐 Python | 📅 2026-11-27
+* 🟢 [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) ⭐ 14,063 | 🐛 93 | 🌐 Python | 📅 2026-10-26 - Reliable implementations of reinforcement learning algorithms in PyTorch. [⭐ 13.9k](https://github.com/DLR-RM/stable-baselines3) ⭐ 14,063 | 🐛 93 | 🌐 Python | 📅 2026-10-26
+* 🟢 [Gymnasium](https://gymnasium.farama.org/) - Developing and comparing reinforcement learning algorithms. [⭐ 12.7k](https://github.com/Farama-Foundation/Gymnasium) ⭐ 12,859 | 🐛 128 | 🌐 Python | 📅 2026-11-27
+* 🟢 [CleanRL](https://github.com/vwxyzjn/cleanrl) ⭐ 10,736 | 🐛 109 | 🌐 Python | 📅 2026-04-20 - Single-file implementations of deep reinforcement learning algorithms. [⭐ 10.5k](https://github.com/vwxyzjn/cleanrl) ⭐ 10,736 | 🐛 109 | 🌐 Python | 📅 2026-04-20
+* 🟢 [Isaac Lab](https://isaac-sim.github.io/IsaacLab/) - GPU-accelerated open-source framework for robot learning built on NVIDIA Isaac Sim. [⭐ 8.3k](https://github.com/isaac-sim/IsaacLab) ⭐ 8,738 | 🐛 401 | 🌐 Python | 📅 2026-11-27
+* 🟢 [ManiSkill](https://github.com/mani-skill/ManiSkill) ⭐ 3,553 | 🐛 172 | 🌐 Python | 📅 2026-08-04 - Robot simulation and manipulation learning package powered by SAPIEN. [⭐ 3.4k](https://github.com/mani-skill/ManiSkill) ⭐ 3,553 | 🐛 172 | 🌐 Python | 📅 2026-08-04
+* 🟡 [Legged Gym](https://github.com/leggedrobotics/legged_gym) ⭐ 3,202 | 🐛 59 | 🌐 Python | 📅 2025-05-29 - Isaac Gym environments for legged robot locomotion training. [⭐ 3.1k](https://github.com/leggedrobotics/legged_gym) ⭐ 3,202 | 🐛 59 | 🌐 Python | 📅 2025-05-29
+* 🟢 [robosuite](https://robosuite.ai/docs/) - A modular simulation framework and benchmark for robot learning. [⭐ 2.7k](https://github.com/ARISE-Initiative/robosuite) ⭐ 2,725 | 🐛 138 | 🌐 Python | 📅 2026-11-27
 * 🟡 [Humanoid-Gym](https://github.com/roboterax/humanoid-gym) ⭐ 2,128 | 🐛 25 | 🌐 Python | 📅 2025-01-26 - Reinforcement learning environment for humanoid robot locomotion. [⭐ 2.1k](https://github.com/roboterax/humanoid-gym) ⭐ 2,128 | 🐛 25 | 🌐 Python | 📅 2025-01-26
-* 🟢 [rl\_games](https://github.com/Denys88/rl_games) ⭐ 1,409 | 🐛 53 | 🌐 Jupyter Notebook | 📅 2026-11-25 - High-performance RL library used in Isaac Gym environments. [⭐ 1.4k](https://github.com/Denys88/rl_games) ⭐ 1,409 | 🐛 53 | 🌐 Jupyter Notebook | 📅 2026-11-25
+* 🟢 [rl\_games](https://github.com/Denys88/rl_games) ⭐ 1,409 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2026-11-27 - High-performance RL library used in Isaac Gym environments. [⭐ 1.4k](https://github.com/Denys88/rl_games) ⭐ 1,409 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2026-11-27
 * 🟢 [SKRL](https://github.com/Toni-SM/skrl) ⭐ 1,105 | 🐛 83 | 🌐 Python | 📅 2026-11-21 - Modular reinforcement learning library with support for multiple ML frameworks. [⭐ 1.1k](https://github.com/Toni-SM/skrl) ⭐ 1,105 | 🐛 83 | 🌐 Python | 📅 2026-11-21
 * 🟡 [AllenAct](https://allenact.org/) - Python/PyTorch-based Research Framework for Embodied AI. [⭐ 384](https://github.com/allenai/allenact) ⭐ 383 | 🐛 58 | 🌐 Python | 📅 2026-05-19
 
 ### General Machine Learning
 
-* 🟢 [mlpack](https://www.mlpack.org/) - Scalable C++ machine learning library. [⭐ 5.7k](https://github.com/mlpack/mlpack) ⭐ 5,731 | 🐛 23 | 🌐 C++ | 📅 2026-11-23
+* 🟢 [mlpack](https://www.mlpack.org/) - Scalable C++ machine learning library. [⭐ 5.7k](https://github.com/mlpack/mlpack) ⭐ 5,731 | 🐛 21 | 🌐 C++ | 📅 2026-11-27
 * 🟡 [DyNet](https://dynet.readthedocs.io/en/latest/) - The Dynamic Neural Network Toolkit. [⭐ 3.4k](https://github.com/clab/dynet) ⭐ 3,427 | 🐛 232 | 🌐 C++ | 📅 2023-12-01
 * 🟡 DLL - Deep Learning Library (DLL) for C++. [⭐ 688](https://github.com/wichtounet/dll) ⭐ 690 | 🐛 1 | 🌐 C++ | 📅 2025-05-27
 
@@ -395,7 +395,7 @@ A curated list of robotics libraries and simulators.
 *Logging, storing, converting, and visualizing robot data, dataset tools, and teleoperation for data collection.*
 
 * 🟢 Any4LeRobot - A collection of utilities and tools for LeRobot. [⭐ 1.2k](https://github.com/Tavish9/any4lerobot) ⭐ 1,173 | 🐛 4 | 🌐 Python | 📅 2026-11-06
-* 🟢 [ReductStore](https://www.reduct.store) - High-performance, time-indexed object storage for robotics and industrial IoT. [⭐ 373](https://github.com/reductstore/reductstore) ⭐ 492 | 🐛 7 | 🌐 Rust | 📅 2026-11-26
+* 🟢 [ReductStore](https://www.reduct.store) - High-performance, time-indexed object storage for robotics and industrial IoT. [⭐ 373](https://github.com/reductstore/reductstore) ⭐ 492 | 🐛 8 | 🌐 Rust | 📅 2026-11-27
 * 🟢 [LeRobot Episode Scoring Toolkit](https://github.com/RoboticsData/score_lerobot_episodes) ⭐ 79 | 🐛 9 | 🌐 Python | 📅 2026-03-13 - One-click tool to score, filter, and export higher-quality LeRobot datasets. [⭐ 77](https://github.com/RoboticsData/score_lerobot_episodes) ⭐ 79 | 🐛 9 | 🌐 Python | 📅 2026-03-13
 * [Foxglove Studio](https://foxglove.dev) - A fully integrated visualization and debugging desktop app for your robotics data.
 
@@ -410,21 +410,21 @@ A curated list of robotics libraries and simulators.
 
 *Related curated lists and collections.*
 
-* 🟢 [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,917 | 🐛 41 | 🌐 Python | 📅 2026-11-25 - Curated list of machine learning frameworks, libraries, and software. [⭐ 74.6k](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,917 | 🐛 41 | 🌐 Python | 📅 2026-11-25
-* 🟢 [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) ⭐ 30,985 | 🐛 105 | 🌐 Python | 📅 2026-11-23 - Python sample codes for robotics algorithms. [⭐ 30.7k](https://github.com/AtsushiSakai/PythonRobotics) ⭐ 30,985 | 🐛 105 | 🌐 Python | 📅 2026-11-23
-* 🟡 [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,236 | 🐛 89 | 📅 2025-05-26 - Curated list of deep learning tutorials, projects, and communities. [⭐ 29k](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,236 | 🐛 89 | 📅 2025-05-26
-* 🟢 [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,893 | 🐛 81 | 🌐 Python | 📅 2026-08-15 - Curated list of AI courses, books, video lectures, and papers. [⭐ 16.7k](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,893 | 🐛 81 | 🌐 Python | 📅 2026-08-15
-* 🟡 [Awesome Robotics (Kiloreux)](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,328 | 🐛 54 | 📅 2024-09-22 - Curated list of robotics resources (Kiloreux). [⭐ 7.2k](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,328 | 🐛 54 | 📅 2024-09-22
-* 🟢 [Robotics Coursework](https://github.com/mithi/robotics-coursework) ⭐ 5,401 | 🐛 2 | 📅 2026-08-31 - A list of robotics courses you can take online. [⭐ 5.3k](https://github.com/mithi/robotics-coursework) ⭐ 5,401 | 🐛 2 | 📅 2026-08-31
+* 🟢 [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,926 | 🐛 42 | 🌐 Python | 📅 2026-11-25 - Curated list of machine learning frameworks, libraries, and software. [⭐ 74.6k](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,926 | 🐛 42 | 🌐 Python | 📅 2026-11-25
+* 🟢 [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) ⭐ 30,988 | 🐛 107 | 🌐 Python | 📅 2026-11-23 - Python sample codes for robotics algorithms. [⭐ 30.7k](https://github.com/AtsushiSakai/PythonRobotics) ⭐ 30,988 | 🐛 107 | 🌐 Python | 📅 2026-11-23
+* 🟡 [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,238 | 🐛 90 | 📅 2025-05-26 - Curated list of deep learning tutorials, projects, and communities. [⭐ 29k](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,238 | 🐛 90 | 📅 2025-05-26
+* 🟢 [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,898 | 🐛 81 | 🌐 Python | 📅 2026-08-15 - Curated list of AI courses, books, video lectures, and papers. [⭐ 16.7k](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,898 | 🐛 81 | 🌐 Python | 📅 2026-08-15
+* 🟡 [Awesome Robotics (Kiloreux)](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,330 | 🐛 54 | 📅 2024-09-22 - Curated list of robotics resources (Kiloreux). [⭐ 7.2k](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,330 | 🐛 54 | 📅 2024-09-22
+* 🟢 [Robotics Coursework](https://github.com/mithi/robotics-coursework) ⭐ 5,403 | 🐛 2 | 📅 2026-08-31 - A list of robotics courses you can take online. [⭐ 5.3k](https://github.com/mithi/robotics-coursework) ⭐ 5,403 | 🐛 2 | 📅 2026-08-31
 * 🟡 [Awesome SLAM Datasets](https://github.com/youngguncho/awesome-slam-datasets) ⭐ 1,951 | 🐛 14 | 📅 2024-12-13 - Curated list of SLAM-related datasets. [⭐ 1.9k](https://github.com/youngguncho/awesome-slam-datasets) ⭐ 1,951 | 🐛 14 | 📅 2024-12-13
 * 🟢 [Awesome Collision Detection](https://github.com/jslee02/awesome-collision-detection) ⭐ 1,048 | 🐛 4 | 🌐 Python | 📅 2026-11-23 - Curated list of collision detection libraries and resources. [⭐ 1k](https://github.com/jslee02/awesome-collision-detection) ⭐ 1,048 | 🐛 4 | 🌐 Python | 📅 2026-11-23
-* 🟢 [Awesome Physical AI](https://github.com/keon/awesome-physical-ai) ⭐ 460 | 🐛 25 | 📅 2026-06-24 - Curated list of academic papers and resources on Physical AI. [⭐ 439](https://github.com/keon/awesome-physical-ai) ⭐ 460 | 🐛 25 | 📅 2026-06-24
-* 🟢 [Awesome VLA Study](https://github.com/MilkClouds/awesome-vla-study) ⭐ 421 | 🐛 0 | 📅 2026-03-21 - Study guide to vision-language-action (VLA) papers for robot learning. [⭐ 402](https://github.com/MilkClouds/awesome-vla-study) ⭐ 421 | 🐛 0 | 📅 2026-03-21
+* 🟢 [Awesome Physical AI](https://github.com/keon/awesome-physical-ai) ⭐ 461 | 🐛 25 | 📅 2026-06-24 - Curated list of academic papers and resources on Physical AI. [⭐ 439](https://github.com/keon/awesome-physical-ai) ⭐ 461 | 🐛 25 | 📅 2026-06-24
+* 🟢 [Awesome VLA Study](https://github.com/MilkClouds/awesome-vla-study) ⭐ 420 | 🐛 0 | 📅 2026-03-21 - Study guide to vision-language-action (VLA) papers for robot learning. [⭐ 402](https://github.com/MilkClouds/awesome-vla-study) ⭐ 420 | 🐛 0 | 📅 2026-03-21
 
 <details>
 <summary>Inactive (6): archived or no commits for 3+ years</summary>
 
-* [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,671 | 🐛 97 | 📅 2024-05-17 - Curated list of computer vision resources. [⭐ 23.6k](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,671 | 🐛 97 | 📅 2024-05-17 · last commit 2021
+* [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,672 | 🐛 97 | 📅 2024-05-17 - Curated list of computer vision resources. [⭐ 23.6k](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,672 | 🐛 97 | 📅 2024-05-17 · last commit 2021
 * [Awesome Robotic Tooling](https://github.com/Ly0n/awesome-robotic-tooling) ⭐ 3,930 | 🐛 15 | 📅 2023-11-20 - Tooling for professional robotic development in C++ and Python with ROS and autonomous driving. [⭐ 3.9k](https://github.com/Ly0n/awesome-robotic-tooling) ⭐ 3,930 | 🐛 15 | 📅 2023-11-20 · last commit 2023
 * [Awesome Robotics (ahundt)](https://github.com/ahundt/awesome-robotics) ⭐ 1,531 | 🐛 11 | 📅 2024-01-10 - Curated list of robotics links and software libraries (ahundt). [⭐ 1.5k](https://github.com/ahundt/awesome-robotics) ⭐ 1,531 | 🐛 11 | 📅 2024-01-10 · last commit 2023
 * [Awesome Human Robot Interaction](https://github.com/Po-Jen/awesome-human-robot-interaction) ⭐ 154 | 🐛 0 | 📅 2019-02-12 - Curated list of human-robot interaction libraries and resources. [⭐ 153](https://github.com/Po-Jen/awesome-human-robot-interaction) ⭐ 154 | 🐛 0 | 📅 2019-02-12 · last commit 2019
@@ -453,4 +453,4 @@ Contributions are very welcome! Please read the [contribution guidelines](https:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
